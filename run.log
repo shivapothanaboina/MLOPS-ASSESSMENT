@@ -1,0 +1,7 @@
+2026-07-07 14:58:42,199 - INFO - Application started
+2026-07-07 14:58:42,202 - INFO - configuration loaded successfully
+2026-07-07 14:58:42,229 - INFO - Dataset loaded successfully with 10 rows
+2026-07-07 14:58:42,241 - INFO - Rolling mean calculated successfully
+2026-07-07 14:58:42,243 - INFO - signal generation completed
+2026-07-07 14:58:42,249 - INFO - Metrics saved successfully
+2026-07-07 14:58:42,249 - INFO - Application finished successfully
